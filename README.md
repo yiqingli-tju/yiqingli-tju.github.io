@@ -14,10 +14,10 @@ Static academic personal homepage for **Yiqing Li (李奕庆)**, styled after th
 
 ## Deploy to GitHub Pages
 
-1. Create a public repository on GitHub named **`qing050306.github.io`**.
+1. Create a public repository on GitHub named **`yiqingli-tju.github.io`**.
 2. Upload all files and folders in this directory (keeping `index.html`, `.nojekyll`, and `assets/` at the repository root).
 3. Go to **Settings → Pages → Build and deployment**, set **Source** to `Deploy from a branch`, choose `main` / `/ (root)`, and click **Save**.
-4. Wait ~1–2 minutes and visit **`https://qing050306.github.io`**.
+4. Wait ~1–2 minutes and visit **`https://yiqingli-tju.github.io`**.
 
 ## Enabling Private Repo Links Later
 
