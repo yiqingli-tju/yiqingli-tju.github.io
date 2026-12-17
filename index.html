@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yiqing Li | Tianjin University</title>
+  <meta name="description" content="Yiqing Li (李奕庆) — Undergraduate student in Artificial Intelligence at Tianjin University. Research on LLM inference optimization and embodied agents.">
+  <meta name="keywords" content="Yiqing Li, Tianjin University, Artificial Intelligence, LLM Inference, Embodied Agents, Adaptive H-PCRG">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Ubuntu+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Left Sticky Sidebar (Minimal Light) -->
+    <header class="sidebar">
+      <div class="avatar-wrap">
+        <img src="./assets/img/avatar.jpg" alt="Yiqing Li">
+      </div>
+
+      <h1>Yiqing Li</h1>
+      <div class="cn-name">李奕庆</div>
+
+      <span class="position">B.Eng. Student in AI</span>
+      <a class="affiliation" href="https://www.tju.edu.cn/" target="_blank" rel="noopener">Tianjin University</a>
+
+      <span class="email-line">
+        <a href="mailto:3023005014@tju.edu.cn">3023005014 (at) tju.edu.cn</a>
+      </span>
+
+      <div class="social-icons">
+        <a href="mailto:3023005014@tju.edu.cn" title="Email" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="./assets/files/Yiqing_Li_CV.pdf" target="_blank" rel="noopener" title="Curriculum Vitae (PDF)" aria-label="Curriculum Vitae">
+          <i class="ai ai-cv"></i>
+        </a>
+        <a href="https://github.com/qing050306" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+
+      <nav class="side-nav" aria-label="Section navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#competitions">Competitions</a>
+        <a href="#honors">Honors &amp; Skills</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+        <i id="theme-icon" class="fas fa-moon"></i>
+        <span id="theme-label">Dark</span>
+      </button>
+    </header>
+
+    <!-- Right Scrollable Academic Content -->
+    <main class="content">
+      <!-- About Me -->
+      <h2 id="about">About Me</h2>
+      <p>
+        I am a junior undergraduate student majoring in <strong>Artificial Intelligence</strong> at
+        <a href="https://www.tju.edu.cn/" target="_blank" rel="noopener">Tianjin University (TJU)</a>
+        (GPA: <strong>3.8 / 4.0</strong>, Rank: <strong>12 / 159</strong>, Top 7.5%).
+      </p>
+      <p>
+        My research focuses on <strong>LLM Systems &amp; Inference Optimization</strong> and
+        <strong>Reliable Embodied Agents</strong>.
+        I enjoy building measurement-driven, reproducible systems—ranging from program-bound failure recovery for robotic agents to multi-tier KV cache management and pipeline-parallel inference optimization on memory- and communication-constrained accelerators.
+      </p>
+      <p>
+        You can view my <a href="./assets/files/Yiqing_Li_CV.pdf" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a>
+        or explore my repositories on <a href="https://github.com/qing050306" target="_blank" rel="noopener">GitHub</a>.
+        I am always glad to connect regarding research collaborations and graduate opportunities.
+      </p>
+
+      <!-- Research Interests -->
+      <h2>Research Interests</h2>
+      <ul>
+        <li><strong>LLM Inference &amp; Systems:</strong> prefix caching &amp; multi-tier KV cache management, pipeline-parallel execution profiling, efficient deployment on communication- and memory-constrained hardware (Ascend NPUs, DGX Spark).</li>
+        <li><strong>Embodied Agents:</strong> program-bound failure recovery, symbolic experience reuse, and reliable long-horizon execution.</li>
+      </ul>
+
+      <!-- Education -->
+      <h2>Education</h2>
+      <div class="edu-item">
+        <span class="edu-school">Tianjin University (TJU)</span>
+      </div>
+      <div class="edu-meta">
+        B.Eng. in Artificial Intelligence &nbsp;&middot;&nbsp; GPA: <strong>3.8 / 4.0</strong> &nbsp;&middot;&nbsp; Rank: <strong>12 / 159 (Top 7.5%)</strong>
+      </div>
+      <div class="coursework">
+        <strong>Selected Coursework:</strong> Machine Learning &amp; Deep Learning (100), Data Structures (100), Operating Systems (98), Computer Systems II (97), Algorithm Design &amp; Analysis (97).
+      </div>
+
+      <!-- Research & Manuscripts -->
+      <h2 id="research">Research &amp; Manuscripts</h2>
+      <ol class="item-list">
+        <!-- Research 1: Adaptive H-PCRG -->
+        <li>
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge">ICASSP '27</span>
+              <span class="badge-sub">2026.05–2026.08</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">Adaptive H-PCRG: Program-Bound Prepared Recovery and Reuse for Robot Coding Agents</div>
+              <div class="pub-meta">
+                <strong>Yiqing Li</strong> &nbsp;&middot;&nbsp;
+                <span class="pub-venue">IEEE ICASSP 2027</span> &nbsp;&middot;&nbsp;
+                <span class="pub-note">First Author, Under Review</span>
+              </div>
+              <p class="pub-desc">
+                Analyzes generated robot control programs prior to execution to derive a <strong>Program Recovery Graph (PRG)</strong>, compiling verified repair steps into reusable symbolic recovery motifs with fresh-output guards and selective continuation rejoin. Across pick-and-place, stacking, and peg-in-hole simulations (CaP-X / Robosuite / MuJoCo), raises native task completion from <strong>85.78% to 89.78%</strong> while cutting online LLM recovery calls by <strong>86.07%</strong> (596 &rarr; 83).
+              </p>
+              <div class="links">
+                <button class="btn-link" type="button" data-toggle-target="detail-hpcrg" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Highlights
+                </button>
+                <!-- Uncomment once qing050306/adaptive-h-pcrg becomes public:
+                <a class="btn-link" href="https://github.com/qing050306/adaptive-h-pcrg" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                -->
+                <span class="btn-muted" title="Repository is currently private during peer review"><i class="fas fa-lock"></i> Code (Coming Soon)</span>
+              </div>
+              <div id="detail-hpcrg" class="details-box">
+                <ul>
+                  <li><strong>Pre-Execution Binding &amp; Selective Rejoin:</strong> Binds anticipation and memory candidates to program stages and data dependencies; upon grasp or motion failure, executes prepared local repair, refreshes continuation data with fresh-output protection (<strong>19/20 vs. 0/20</strong> stack success on stale data), and rejoins downstream blocks (saving <strong>1.42</strong> primitive calls &amp; <strong>60.61</strong> simulator steps per episode vs. stage replay).</li>
+                  <li><strong>Compiled Motif Reuse:</strong> Strips concrete bindings after verified recovery to distill reusable symbolic motifs—matching manual template success (<strong>53/60</strong>) with <strong>0</strong> online LLM calls vs. 60 calls under prompted motifs.</li>
+                  <li><strong>Causal-Signature Filtering:</strong> Reduces offline grounding calls from <strong>159 &rarr; 115</strong> with zero loss in executable coverage across 240 queries.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Robot Coding Agents</span>
+                <span class="tag">CaP-X / MuJoCo</span>
+                <span class="tag">Program Recovery Graph</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Research 2: Ascend 910B LLM Inference Optimization -->
+        <li>
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge">LLM Systems</span>
+              <span class="badge-sub">2026.08–Present</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">LLM Inference Optimization on Communication-Constrained Platforms</div>
+              <div class="pub-meta">
+                <strong>Yiqing Li</strong> &nbsp;&middot;&nbsp;
+                <span class="pub-venue">Huawei Ascend 910B &middot; vLLM-Ascend</span>
+              </div>
+              <p class="pub-desc">
+                Profiles and optimizes <strong>Qwen3.5-27B</strong> inference on dual Huawei Ascend 910B NPUs using <strong>vLLM-Ascend</strong>. Aligns cross-device pipeline-parallel execution traces to pinpoint a <strong>3.88 ms</strong> average inter-device send-to-next-kernel scheduling gap during decoding, and validates an input-buffer reuse optimization achieving token-for-token identical outputs across 24 paired requests.
+              </p>
+              <div class="links">
+                <span class="btn-muted"><i class="fas fa-flask"></i> Ongoing Research</span>
+              </div>
+              <div class="tags">
+                <span class="tag">vLLM-Ascend</span>
+                <span class="tag">Huawei Ascend 910B</span>
+                <span class="tag">Pipeline Parallelism</span>
+                <span class="tag">Trace Profiling</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Research 3: DGX Spark KV Cache Management -->
+        <li>
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge">KV Cache</span>
+              <span class="badge-sub">2026.03–2026.05</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">Low-Concurrency Agent Inference &amp; Multi-Tier KV Cache Management on DGX Spark</div>
+              <div class="pub-meta">
+                <strong>Yiqing Li</strong> &nbsp;&middot;&nbsp;
+                <span class="pub-venue">NVIDIA DGX Spark &middot; SGLang</span>
+              </div>
+              <p class="pub-desc">
+                Deploys <strong>Qwen3.5-35B-A3B</strong> via <strong>SGLang</strong> on DGX Spark to study memory-pressure scenarios where part of the KV cache spills to disk. Designs and replays shared-prefix multi-turn agent traces, benchmarking default <strong>Radix Tree</strong> prefix caching against <strong>HiCache</strong> three-tier caching (tracking L1/L2/L3 prefix token placement alongside TTFT, TPOT, throughput, and E2E latency).
+              </p>
+              <div class="tags">
+                <span class="tag">SGLang</span>
+                <span class="tag">DGX Spark</span>
+                <span class="tag">RadixAttention</span>
+                <span class="tag">HiCache (L1/L2/L3)</span>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Selected Projects -->
+      <div class="section-header-row" id="projects">
+        <h2>Selected Projects</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button class="filter-btn active" type="button" data-filter="all">All (6)</button>
+          <button class="filter-btn" type="button" data-filter="llm">LLM &amp; RAG</button>
+          <button class="filter-btn" type="button" data-filter="ml">ML &amp; Data</button>
+          <button class="filter-btn" type="button" data-filter="systems">Edge &amp; Security</button>
+        </div>
+      </div>
+
+      <ol class="item-list">
+        <!-- Project 1: Adaptive GraphRAG (Public) -->
+        <li class="project-item" data-category="llm">
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-course">GraphRAG</span>
+              <span class="badge-sub">Knowledge Eng.</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">
+                <a href="https://github.com/Jiejiezi-jie/2026graph" target="_blank" rel="noopener">Adaptive GraphRAG &amp; Medical Retrieval Workbench</a>
+              </div>
+              <div class="pub-meta">
+                Team Project &nbsp;&middot;&nbsp; <span class="pub-venue">Knowledge Engineering Course Project</span>
+              </div>
+              <p class="pub-desc">
+                End-to-end benchmarking, adaptive routing, and interactive visualization platform unifying <strong>Vector RAG</strong>, <strong>LightRAG</strong>, and <strong>PathRAG</strong> backends over medical benchmarks (<code>GraphRAG-Bench</code> with <code>BGE-M3</code>). Pairs a multi-objective query router with a full-stack graph QA workbench built in <strong>FastAPI</strong> and <strong>React 19 + Cytoscape</strong>.
+              </p>
+              <div class="links">
+                <a class="btn-link" href="https://github.com/Jiejiezi-jie/2026graph" target="_blank" rel="noopener">
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <button class="btn-link" type="button" data-toggle-target="detail-graphrag" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Architecture
+                </button>
+              </div>
+              <div id="detail-graphrag" class="details-box">
+                <ul>
+                  <li><strong>Three-Backend Evaluation Pipeline:</strong> Standardized indexing, retrieval probes, and cross-method runners comparing Vector baseline, LightRAG, and PathRAG under unified latency and shared-graph protocols.</li>
+                  <li><strong>Adaptive Router (<code>src/router/</code>):</strong> Feature extraction, classifier training, grid search, and multi-objective routing balancing answer quality against retrieval cost.</li>
+                  <li><strong>Interactive Workbench:</strong> FastAPI service + React 19 / Vite / Cytoscape frontend for live subgraph inspection and medical QA demonstration.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">LightRAG / PathRAG</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">React 19 + Cytoscape</span>
+                <span class="tag">BGE-M3</span>
+                <span class="tag">Adaptive Routing</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Project 2: NLP Long-Context Memory (Private) -->
+        <li class="project-item" data-category="llm">
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-course">Long-Context</span>
+              <span class="badge-sub">NLP</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">Structured Memory Modeling &amp; Evidence Selection for Long-Context QA</div>
+              <div class="pub-meta">
+                Team Project &nbsp;&middot;&nbsp; <span class="pub-venue">Natural Language Processing Course Project</span>
+              </div>
+              <p class="pub-desc">
+                Reproducible local experimental suite built atop <code>MemPursuit</code> using <strong>Qwen2.5-7B-Instruct</strong> (via vLLM), <strong>BGE-large-en-v1.5</strong>, and <strong>Qdrant</strong> on <strong>LoCoMo-10</strong>. Compares 5 evidence-selection strategies under strict Qwen chat-template token budgets (1024 / 2048 / 4096 tokens, 2,280 formal answers): our query-aware residual selection consistently improves F1 over baseline residual selection while cutting selection &amp; packing latency to <strong>50–68 ms</strong> (~3&times; faster than BGE reranking at 194–200 ms).
+              </p>
+              <div class="links">
+                <button class="btn-link" type="button" data-toggle-target="detail-nlp" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Highlights
+                </button>
+                <!-- Uncomment if Jiejiezi-jie/NLP-group is made public:
+                <a class="btn-link" href="https://github.com/Jiejiezi-jie/NLP-group" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                -->
+                <span class="btn-muted"><i class="fas fa-lock"></i> Private Repo</span>
+              </div>
+              <div id="detail-nlp" class="details-box">
+                <ul>
+                  <li><strong>5 Selection Strategies Evaluated:</strong> Hybrid top-20 ranking (from 200 candidates), cosine ranking, BGE per-item reranking, baseline residual selection (<code>mempursuit.select</code>), and improved residual selection incorporating original-question relevance.</li>
+                  <li><strong>Engineering Rigor:</strong> Added per-message ingestion checkpointing, exact Qwen chat-template token accounting, end-to-end latency profiling, and decoupled EM/F1 vs. local LLM-as-judge reporting.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">vLLM</span>
+                <span class="tag">Qwen2.5-7B</span>
+                <span class="tag">Qdrant</span>
+                <span class="tag">BGE-large</span>
+                <span class="tag">LoCoMo-10</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Project 3: CPU ArXiv Benchmark (Public) -->
+        <li class="project-item" data-category="ml">
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-course">Data Mining</span>
+              <span class="badge-sub">OGB-Arxiv</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">
+                <a href="https://github.com/qing050306/cpu-arxiv-benchmark" target="_blank" rel="noopener">CPU-Only Multi-Task Learning Benchmark on OGB-Arxiv</a>
+              </div>
+              <div class="pub-meta">
+                <strong>Yiqing Li</strong> &nbsp;&middot;&nbsp; <span class="pub-venue">Data Mining Course Project</span>
+              </div>
+              <p class="pub-desc">
+                Controlled CPU-only experimental package on <strong>OGB-Arxiv</strong> (128-dim paper features &amp; citation graph) across three tasks: 40-class subject classification, publication-year regression, and citation-graph community detection (101 supervised fits + graph runs). Demonstrates that square-root weighting raises minority-10-class mean recall from <strong>3.47% &rarr; 18.03%</strong> at near-unchanged overall accuracy (7,921 &rarr; 7,920 / 15,000), L1 loss cuts regression MAE from <strong>2.3533 &rarr; 2.2616 years</strong>, and Louvain reaches <strong>0.7954</strong> mean unweighted modularity vs. <strong>0.6148</strong> for asynchronous label propagation.
+              </p>
+              <div class="links">
+                <a class="btn-link" href="https://github.com/qing050306/cpu-arxiv-benchmark" target="_blank" rel="noopener">
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <button class="btn-link" type="button" data-toggle-target="detail-arxiv" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Experiments
+                </button>
+              </div>
+              <div id="detail-arxiv" class="details-box">
+                <ul>
+                  <li><strong>Three-Axis Methodology:</strong> Systematically contrasts hyperparameter tuning, model substitution (Logistic Regression, LinearSVC, Decision Tree, Random Forest, MLP, HistGradientBoosting, Louvain, LPA), and data-characteristic adaptations (class weighting, PCA-64, prior-offset calibration, triangle-closure edge reweighting).</li>
+                  <li><strong>Reproducible CLI:</strong> Ships locked Conda environments, synthetic-data smoke tests, checkpoint resume (<code>--resume</code>), and automated artifact verification.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">scikit-learn</span>
+                <span class="tag">OGB-Arxiv</span>
+                <span class="tag">Louvain</span>
+                <span class="tag">Long-Tail Learning</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Project 4: ML-GV02-03 (Public) -->
+        <li class="project-item" data-category="ml">
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-course">Bio-ML</span>
+              <span class="badge-sub">Machine Learning</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">
+                <a href="https://github.com/Jiejiezi-jie/ML-GV02-03" target="_blank" rel="noopener">Multi-Objective Evaluation &amp; Pareto Selection for GvpA Candidate Sequences</a>
+              </div>
+              <div class="pub-meta">
+                Team Project &nbsp;&middot;&nbsp; <span class="pub-venue">Machine Learning Course Project</span>
+              </div>
+              <p class="pub-desc">
+                Systematic multi-objective evaluation and candidate-shortlist stability study on frozen <strong>GvpA</strong> protein sequence candidates. Integrates multi-metric correlation analysis, <strong>Pareto frontier</strong> optimization, per-dimension ablation, weight/threshold perturbation stability regions, custom compositional consistency &amp; <strong>S4PRED</strong> local secondary-structure scoring, round-robin deduplication, and reference-library update verification.
+              </p>
+              <div class="links">
+                <a class="btn-link" href="https://github.com/Jiejiezi-jie/ML-GV02-03" target="_blank" rel="noopener">
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <button class="btn-link" type="button" data-toggle-target="detail-gv02" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Highlights
+                </button>
+              </div>
+              <div id="detail-gv02" class="details-box">
+                <ul>
+                  <li><strong>Stability &amp; Sensitivity Analysis:</strong> Characterizes stable weight intervals, single-metric substitution boundaries, and paired-threshold rank-swap regimes against randomized controls.</li>
+                  <li><strong>Coverage &amp; Diversity Optimization:</strong> Implements round-robin deduplication and bounded (&le;2 swap) coverage repair alongside a one-command standalone workspace restoration script for full reproducibility.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Pareto Frontier</span>
+                <span class="tag">S4PRED</span>
+                <span class="tag">Ablation &amp; Stability</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Project 5: Raspberry Pi Offline Voice Assistant (Private) -->
+        <li class="project-item" data-category="systems">
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-course">Edge AI</span>
+              <span class="badge-sub">Speech Practice</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">"Xiaopai": Fully Offline Chinese Voice Assistant on Raspberry Pi 4B</div>
+              <div class="pub-meta">
+                Team Project &nbsp;&middot;&nbsp; <span class="pub-venue">Speech Information Processing Comprehensive Practice</span>
+              </div>
+              <p class="pub-desc">
+                End-to-end offline Chinese voice interaction system deployed on 64-bit <strong>Raspberry Pi 4B</strong> (4 GB RAM) with a 6-mic ReSpeaker array. Combines streaming <strong>Zipformer</strong> wake-word spotting, <strong>GCC-PHAT DOA</strong> &amp; beamforming (+2.7 dB SNR gain &gt;1 kHz), parallel <strong>SenseVoice-small</strong> ASR + <strong>WeSpeaker</strong> voiceprint + <strong>emotion2vec+</strong> emotion recognition, local <strong>Qwen3.5-2B (Q4_K_M)</strong> one-shot JSON tool routing over a role-isolated family health KB, and punctuation-chunked streaming <strong>FastSpeech2 + MB-MelGAN</strong> TTS—cutting time-to-first-audio from <strong>72.6 s &rarr; 14.4 s</strong>.
+              </p>
+              <div class="links">
+                <button class="btn-link" type="button" data-toggle-target="detail-pi" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Pipeline
+                </button>
+                <!-- Uncomment if Jiejiezi-jie/Pi is made public:
+                <a class="btn-link" href="https://github.com/Jiejiezi-jie/Pi" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                -->
+                <span class="btn-muted"><i class="fas fa-lock"></i> Private Repo</span>
+              </div>
+              <div id="detail-pi" class="details-box">
+                <ul>
+                  <li><strong>Acoustic Front-End:</strong> 8-channel capture, 32 ms energy filtering, GCC-PHAT TDOA direction-of-arrival estimation, frequency-domain delay-and-sum beamforming, and optional VoiceFilter multi-speaker enhancement.</li>
+                  <li><strong>Edge LLM &amp; Privacy-Aware Routing:</strong> Local <code>llama-server</code> serving Qwen3.5-2B with speaker-identity access control (personal, authorized family dependents, and guest isolation) across 128 health entries, backed by <strong>66 unit tests</strong>.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">Raspberry Pi 4B</span>
+                <span class="tag">sherpa-onnx</span>
+                <span class="tag">llama.cpp</span>
+                <span class="tag">Qwen3.5-2B</span>
+                <span class="tag">Beamforming &amp; TTS</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Project 6: LLM Vulnerability Discovery (Private) -->
+        <li class="project-item" data-category="systems llm">
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-course">AI Security</span>
+              <span class="badge-sub">Network Security</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">LLM-Assisted Web Vulnerability Discovery &amp; Verification Pipeline</div>
+              <div class="pub-meta">
+                Team Project &nbsp;&middot;&nbsp; <span class="pub-venue">Network Security Course Project</span>
+              </div>
+              <p class="pub-desc">
+                Automated web vulnerability auditing and PoC verification harness across three local testbed groups (custom Python/SQLite teaching range, DSVW, and DVWA / SQLi-Labs). Evaluates four iterative prompt designs (<code>P0–P3</code>) over <strong>136 tasks</strong> (34 samples &times; 4 versions) with decoupled grading for static classification, script execution, target reachability, and independent exploitation confirmation—reaching <strong>16/16</strong> static accuracy on the F1 C16 benchmark with full trace auditing.
+              </p>
+              <div class="links">
+                <button class="btn-link" type="button" data-toggle-target="detail-sec" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Details
+                </button>
+                <!-- Uncomment if Jiejiezi-jie/network-safe is made public:
+                <a class="btn-link" href="https://github.com/Jiejiezi-jie/network-safe" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                -->
+                <span class="btn-muted"><i class="fas fa-lock"></i> Private Repo</span>
+              </div>
+              <div id="detail-sec" class="details-box">
+                <ul>
+                  <li><strong>Decoupled Verification Architecture:</strong> Separates LLM static triage from runtime PoC execution against live HTTP/SQLite/MariaDB ranges, capturing raw prompts, responses, failures, and verification logs across 10 offline integrity check groups.</li>
+                  <li><strong>Multi-Range Coverage:</strong> Covers authorization bypass, SQL injection, XSS contexts, and PHP/Python web vulnerabilities with optional Playwright browser verification.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">LLM Auditing</span>
+                <span class="tag">DVWA / DSVW</span>
+                <span class="tag">PoC Verification</span>
+                <span class="tag">Playwright</span>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Competitions -->
+      <h2 id="competitions">Competitions</h2>
+      <ol class="item-list">
+        <li>
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-award">Challenge Cup</span>
+              <span class="badge-sub">2025.06–2025.11</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">Typhoon Sentinel: Autonomous Marine Typhoon Detection &amp; Early Warning System</div>
+              <div class="pub-meta">
+                19th "Challenge Cup" National Extracurricular Academic Science &amp; Technology Works Competition &nbsp;&middot;&nbsp;
+                <span class="pub-note">National Bronze Medal &amp; Tianjin Special Prize</span>
+              </div>
+              <p class="pub-desc">
+                Contributed to designing an autonomously deployable marine sensing platform equipped with a vertical launch mechanism to deliver meteorological sensors directly into typhoon core regions, providing real-time in-situ observations for intensity forecasting and hazard early warning.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="pub-row">
+            <div class="pub-badge-col">
+              <span class="badge badge-course">MCM / ICM</span>
+              <span class="badge-sub">Campus Selection</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-title">Performance Evaluation &amp; Scenic Fleet Deployment for Mountain Assistive Exoskeletons</div>
+              <div class="pub-meta">
+                Team Project &nbsp;&middot;&nbsp; <span class="pub-venue">MCM/ICM Campus Selection Mathematical Modeling</span>
+              </div>
+              <p class="pub-desc">
+                Built a coupled physiological–mechanical and fleet-operations modeling framework across tourist sightseeing and load-bearing rescue missions. Validated metabolic power balance against treadmill physiological data, cross-checked fatigue–battery climbing trajectories via SciPy <code>DOP853</code> ODE integration, analyzed power-loss and torque risks, and optimized rental, charging, and rescue staging logistics in a 24-page English technical report.
+              </p>
+              <div class="links">
+                <button class="btn-link" type="button" data-toggle-target="detail-mcm" aria-expanded="false">
+                  <i class="fas fa-list-ul"></i> Modeling Scope
+                </button>
+                <!-- Uncomment if Jiejiezi-jie/competition is made public:
+                <a class="btn-link" href="https://github.com/Jiejiezi-jie/competition" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                -->
+                <span class="btn-muted"><i class="fas fa-lock"></i> Private Repo</span>
+              </div>
+              <div id="detail-mcm" class="details-box">
+                <ul>
+                  <li><strong>Four Core Modules:</strong> (1) Human &amp; battery metabolic energy balance, (2) coupled fatigue/battery dynamics &amp; first-stopping events, (3) power-off &amp; assist-mismatch torque risk analysis across user demographics, and (4) scenic fleet sizing, pricing, and rescue staging optimization.</li>
+                  <li><strong>Stress-Testing Extensions:</strong> Curvature/turning lateral-support sensitivity, age-stratified capability stress tests, and mid-route checkpoint battery swapping across 7 charge levels and 2 terrain conditions.</li>
+                </ul>
+              </div>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">SciPy (DOP853)</span>
+                <span class="tag">ODE Modeling</span>
+                <span class="tag">Operations Research</span>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Honors & Awards -->
+      <h2 id="honors">Honors &amp; Awards</h2>
+      <ul class="compact-list">
+        <li>
+          <span class="compact-year">2025</span>
+          <span><strong>National Bronze Medal</strong> &amp; <strong>Tianjin Special Prize (Grand Prize)</strong>, 19th "Challenge Cup" National College Students' Academic Science &amp; Technology Works Competition</span>
+        </li>
+        <li>
+          <span class="compact-year">2025</span>
+          <span><strong>Tianjin Municipal People's Government Scholarship</strong></span>
+        </li>
+        <li>
+          <span class="compact-year">2025</span>
+          <span><strong>University-Level Merit Student</strong>, Tianjin University</span>
+        </li>
+        <li>
+          <span class="compact-year">2024</span>
+          <span><strong>Second Prize (Tianjin Division)</strong>, National College Mathematics Competition</span>
+        </li>
+        <li>
+          <span class="compact-year">2026</span>
+          <span><strong>University Student Representative</strong> &nbsp;&middot;&nbsp; <strong>Three-Star Volunteer</strong> (300+ service hours)</span>
+        </li>
+      </ul>
+
+      <!-- Technical Skills -->
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-label">Languages</div>
+        <div>Python, C/C++, SQL, Shell, HTML / CSS / JavaScript</div>
+
+        <div class="skill-label">AI &amp; Serving</div>
+        <div>PyTorch, vLLM / vLLM-Ascend, SGLang, llama.cpp, ONNX Runtime / sherpa-onnx, Transformer Architecture</div>
+
+        <div class="skill-label">Data &amp; Systems</div>
+        <div>FastAPI, Qdrant, scikit-learn, SciPy, React / Cytoscape, Linux, Performance Profiling &amp; Controlled Experiments</div>
+      </div>
+
+      <footer class="page-footer">
+        <span>&copy; 2026 Yiqing Li &middot; Last updated Dec. 2026</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
